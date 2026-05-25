@@ -1,0 +1,24 @@
+[run]
+
+omit =
+
+    scripts/api_ingestion.py
+
+    scripts/generate_data.py
+
+    scripts/models.py
+
+    scripts/warehouse_loader.py
+
+[report]
+
+omit =
+
+    scripts/api_ingestion.py
+
+    scripts/generate_data.py
+
+    scripts/models.py
+
+    scripts/warehouse_loader.py
+ 
